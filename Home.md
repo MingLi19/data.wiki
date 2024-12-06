@@ -1,1 +1,1 @@
-Welcome to the data wiki!
+大家请遵守开发手册中的流程和规范！
