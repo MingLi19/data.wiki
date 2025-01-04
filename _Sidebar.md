@@ -6,3 +6,4 @@
 * [迭代流程](https://github.com/MingLi19/data/wiki/%E6%AF%8F%E5%91%A8%E4%B8%80%E4%B8%AA%E8%BF%AD%E4%BB%A3)
 * [ER](https://github.com/MingLi19/data/wiki/ER%E5%9B%BE)
 * [数据库迁移](https://github.com/MingLi19/data/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6)
+* [环境变量](https://github.com/MingLi19/data/wiki/%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F)
